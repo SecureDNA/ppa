@@ -1,27 +1,27 @@
 Package: synthclient
-Version: 1.2.1
-Architecture: arm64
+Version: 1.3.2
+Architecture: amd64
 Maintainer: SecureDNA Stiftung (SecureDNA Foundation)
 Depends: libc6 (>= 2.34), libssl3 (>= 3.0.2)
-Filename: ./synthclient_1.2.1_arm64.deb
-Size: 14648302
-MD5sum: cb5196f785b922cd6cbe1db1550da68b
-SHA1: 5f930819ec9c7c7d2194ad621649678f69f7331c
-SHA256: 3c9d9ca4fa90404e30be699b8ed4d1cbd7c5f748519dec2ee0f2a236a062eed2
+Filename: ./synthclient_1.3.2_amd64.deb
+Size: 15917816
+MD5sum: a4fe049fff55f09ee007f2910439bcd2
+SHA1: f6bdb7a2f0ccd3003a4a6bc13fd253679d0bbfd6
+SHA256: bf864b266e572eece589aaf0fc0a355c1eccf9963a0ce3fe09fb5d8bc87e08e1
 Description: SecureDNA client
  This is the client-side part of the SecureDNA synthesis screening system,
  along with related utilities.  For more information, see https://securedna.org/
 
 Package: synthclient
-Version: 1.2.1
-Architecture: amd64
+Version: 1.3.2
+Architecture: arm64
 Maintainer: SecureDNA Stiftung (SecureDNA Foundation)
 Depends: libc6 (>= 2.34), libssl3 (>= 3.0.2)
-Filename: ./synthclient_1.2.1_amd64.deb
-Size: 15464290
-MD5sum: 26136e03136e4d0647b77fd664e38842
-SHA1: ca0a53bb8a8066a49f341ed71e54affe676ed7c5
-SHA256: afbb11a90d56c0c9e86f6b244966a3e1c15dea41c7764d90ad542b4f2b1bf0af
+Filename: ./synthclient_1.3.2_arm64.deb
+Size: 15209306
+MD5sum: 68c29b80e8815ec2ca30c1a451281e62
+SHA1: 6a6787c1e40f553abbbc26bdd26a1fc949dfb425
+SHA256: 2242a666c3d7e28689b9fc2c0d71c5ba8b23faf9738384a7ad93b515fbd6059b
 Description: SecureDNA client
  This is the client-side part of the SecureDNA synthesis screening system,
  along with related utilities.  For more information, see https://securedna.org/
